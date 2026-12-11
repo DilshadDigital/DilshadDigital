@@ -9,6 +9,7 @@
   <a href="https://dilshad.digital/portfolio"><img src="https://img.shields.io/badge/Portfolio-0a0a10?style=for-the-badge&logo=bookstack&logoColor=00D4FF" alt="Portfolio"></a>
   <a href="https://apps.apple.com/us/developer/dilshad-ahmed/id6822071956"><img src="https://img.shields.io/badge/App_Store-7_apps-0a0a10?style=for-the-badge&logo=apple&logoColor=white&labelColor=0a0a10&color=1a1a2e" alt="App Store"></a>
   <a href="https://play.google.com/store/apps/developer?id=DILSHAD.DIGITAL"><img src="https://img.shields.io/badge/Google_Play-0a0a10?style=for-the-badge&logo=googleplay&logoColor=00D4FF" alt="Google Play"></a>
+  <a href="https://www.linkedin.com/in/dilshad-ahmed95/"><img src="https://img.shields.io/badge/LinkedIn-0a0a10?style=for-the-badge&logo=linkedin&logoColor=00D4FF" alt="LinkedIn"></a>
   <a href="https://www.instagram.com/dilshad.digital/"><img src="https://img.shields.io/badge/Instagram-0a0a10?style=for-the-badge&logo=instagram&logoColor=FF6B35" alt="Instagram"></a>
   <a href="mailto:Dilshadkurd95@gmail.com"><img src="https://img.shields.io/badge/Email-0a0a10?style=for-the-badge&logo=gmail&logoColor=FF8F5C" alt="Email"></a>
 </p>
