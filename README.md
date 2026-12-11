@@ -1,6 +1,6 @@
 # Dilshad Ahmed
 
-Full-stack and mobile app developer in **Duhok, Kurdistan Region of Iraq**, and founder of **[Dilshad.Digital](https://dilshad.digital)** (since 2019).
+Full-stack and mobile app developer in **Duhok, Kurdistan Region of Iraq**, and founder of **[Dilshad.Digital](https://dilshad.digital)** (since 2017).
 
 I build websites, business systems (ERP, POS, LIMS) and iPhone, iPad, Mac and Android apps for companies in the Kurdistan Region, across Iraq and abroad. I work in Kurdish, English and Arabic.
 
