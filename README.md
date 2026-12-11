@@ -1,26 +1,20 @@
 <a href="https://dilshad.digital/dilshad-ahmed"><img src="assets/banner.webp" alt="Dilshad Ahmed: full-stack and mobile app developer in Duhok, Kurdistan Region of Iraq. Founder of Dilshad.Digital." width="100%"></a>
 
 <p align="center">
-  <a href="https://dilshad.digital/dilshad-ahmed"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=22&duration=2800&pause=900&color=FF8F5C&center=true&vCenter=true&width=760&lines=Websites+for+companies+in+Duhok%2C+Erbil+%26+Zakho;ERP%2C+POS+and+laboratory+systems+(LIMS);iPhone%2C+iPad%2C+Mac+%26+Android+apps;Building+Dilshad.Digital+since+2017" alt="Websites, ERP, POS and lab systems, iPhone, iPad, Mac and Android apps"></a>
+  <a href="https://dilshad.digital"><img src="https://img.shields.io/badge/Website-dilshad.digital-FF6B35?style=flat&labelColor=0a0a10" alt="Website: dilshad.digital"></a>
+  <a href="https://dilshad.digital/portfolio"><img src="https://img.shields.io/badge/Portfolio-Client_work_%26_apps-00D4FF?style=flat&labelColor=0a0a10" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/dilshad-ahmed95/"><img src="https://img.shields.io/badge/LinkedIn-Dilshad_Ahmed-0A66C2?style=flat&logo=linkedin&logoColor=white&labelColor=0a0a10" alt="LinkedIn"></a>
+  <a href="https://apps.apple.com/us/developer/dilshad-ahmed/id6822071956"><img src="https://img.shields.io/badge/App_Store-7_apps-f8f8fc?style=flat&logo=apple&logoColor=white&labelColor=0a0a10" alt="App Store: 7 apps"></a>
+  <a href="mailto:Dilshadkurd95@gmail.com"><img src="https://img.shields.io/badge/Email-Dilshadkurd95%40gmail.com-ff8f5c?style=flat&labelColor=0a0a10" alt="Email"></a>
 </p>
 
-<p align="center">
-  <a href="https://dilshad.digital"><img src="https://img.shields.io/badge/dilshad.digital-0a0a10?style=for-the-badge&logo=googlechrome&logoColor=FF6B35" alt="Website"></a>
-  <a href="https://dilshad.digital/portfolio"><img src="https://img.shields.io/badge/Portfolio-0a0a10?style=for-the-badge&logo=bookstack&logoColor=00D4FF" alt="Portfolio"></a>
-  <a href="https://apps.apple.com/us/developer/dilshad-ahmed/id6822071956"><img src="https://img.shields.io/badge/App_Store-7_apps-0a0a10?style=for-the-badge&logo=apple&logoColor=white&labelColor=0a0a10&color=1a1a2e" alt="App Store"></a>
-  <a href="https://play.google.com/store/apps/developer?id=DILSHAD.DIGITAL"><img src="https://img.shields.io/badge/Google_Play-0a0a10?style=for-the-badge&logo=googleplay&logoColor=00D4FF" alt="Google Play"></a>
-  <a href="https://www.linkedin.com/in/dilshad-ahmed95/"><img src="https://img.shields.io/badge/LinkedIn-0a0a10?style=for-the-badge&logo=linkedin&logoColor=00D4FF" alt="LinkedIn"></a>
-  <a href="https://www.instagram.com/dilshad.digital/"><img src="https://img.shields.io/badge/Instagram-0a0a10?style=for-the-badge&logo=instagram&logoColor=FF6B35" alt="Instagram"></a>
-  <a href="mailto:Dilshadkurd95@gmail.com"><img src="https://img.shields.io/badge/Email-0a0a10?style=for-the-badge&logo=gmail&logoColor=FF8F5C" alt="Email"></a>
-</p>
+### About
 
-### 👋 About
+I'm **Dilshad Ahmed**, a full-stack and mobile app developer based in **Duhok, Kurdistan Region of Iraq**, and the founder of **[Dilshad.Digital](https://dilshad.digital)** (2017). I design, build and maintain business software and apps for companies in Kurdistan, across Iraq and abroad, and I stay with a system after launch: hosting, updates, support and new features.
 
-I'm **Dilshad Ahmed**, a Kurdish full-stack and mobile app developer from **Duhok, Kurdistan Region of Iraq**. Since 2017 I've run **[Dilshad.Digital](https://dilshad.digital)**, building websites, business systems and apps for companies across Kurdistan, Iraq and abroad. I take projects end to end, from planning and design to deployment and maintenance, and I work in Kurdish, Arabic and English.
-
-- 🏢 Business software in daily use by TGF, Vajeen Specialist Laboratory, Darash, Roshna Medical, Saido Oil, Kocher Cigar, Omer Store and Rasan Precast
-- 📱 7 apps on the App Store under my own name, and Masterly Quiz on Google Play
-- 🌍 Read this in [العربية](https://dilshad.digital/ar/dilshad-ahmed) or [کوردی](https://dilshad.digital/ku/dilshad-ahmed)
+- **Business systems** in daily use at TGF, Vajeen Specialist Laboratory, Darash, Roshna Medical, Saido Oil, Kocher Cigar, Omer Store and Rasan Precast
+- **Seven apps** on the App Store under my own name, and Masterly Quiz on Google Play
+- **Working languages:** Kurdish, Arabic and English · profile in [العربية](https://dilshad.digital/ar/dilshad-ahmed) and [کوردی](https://dilshad.digital/ku/dilshad-ahmed)
 
 <br>
 
@@ -59,10 +53,10 @@ I'm **Dilshad Ahmed**, a Kurdish full-stack and mobile app developer from **Duho
 
 <br>
 
-### 🛠 Stack
+### Stack
 
 <p align="center">
-  <a href="https://dilshad.digital/services"><img src="https://skillicons.dev/icons?i=laravel,php,vue,react,ts,tailwind,swift,flutter,dart,rust,mysql,redis,docker,nginx,linux,aws&perline=8&theme=dark" alt="Laravel, PHP, Vue, React, TypeScript, Tailwind, Swift, Flutter, Dart, Rust, MySQL, Redis, Docker, Nginx, Linux, AWS"></a>
+  <a href="https://dilshad.digital/services"><img src="https://skillicons.dev/icons?i=laravel,php,vue,react,ts,swift,flutter,rust,mysql,docker&perline=10&theme=dark" alt="Laravel, PHP, Vue, React, TypeScript, Swift, Flutter, Rust, MySQL, Docker"></a>
 </p>
 
 <br>
