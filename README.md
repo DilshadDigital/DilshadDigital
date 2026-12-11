@@ -53,6 +53,12 @@ I'm **Dilshad Ahmed**, a full-stack and mobile app developer based in **Duhok, K
 
 <br>
 
+### Open source
+
+- **[al-quran](https://github.com/DilshadDigital/al-quran)**: a private, ad-free Muslim companion in Flutter for iPhone, iPad, Mac, Android and the web. Page-accurate Madani mushaf, prayer times tested against AlAdhan, Qibla, adhkar, 29 languages including Kurdish and Arabic. [Try the web version](https://dilshad55.github.io/alquran-app/app/).
+
+<br>
+
 ### Stack
 
 <p align="center">
