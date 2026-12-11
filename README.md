@@ -1,11 +1,11 @@
 <a href="https://dilshad.digital/dilshad-ahmed"><img src="assets/banner.webp" alt="Dilshad Ahmed: full-stack and mobile app developer in Duhok, Kurdistan Region of Iraq. Founder of Dilshad.Digital." width="100%"></a>
 
 <p align="center">
-  <a href="https://dilshad.digital"><img src="https://img.shields.io/badge/Website-dilshad.digital-FF6B35?style=flat&labelColor=0a0a10" alt="Website: dilshad.digital"></a>
-  <a href="https://dilshad.digital/portfolio"><img src="https://img.shields.io/badge/Portfolio-Client_work_%26_apps-00D4FF?style=flat&labelColor=0a0a10" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/dilshad-ahmed95/"><img src="https://img.shields.io/badge/LinkedIn-Dilshad_Ahmed-0A66C2?style=flat&logo=linkedin&logoColor=white&labelColor=0a0a10" alt="LinkedIn"></a>
-  <a href="https://apps.apple.com/us/developer/dilshad-ahmed/id6822071956"><img src="https://img.shields.io/badge/App_Store-7_apps-f8f8fc?style=flat&logo=apple&logoColor=white&labelColor=0a0a10" alt="App Store: 7 apps"></a>
-  <a href="mailto:Dilshadkurd95@gmail.com"><img src="https://img.shields.io/badge/Email-Dilshadkurd95%40gmail.com-ff8f5c?style=flat&labelColor=0a0a10" alt="Email"></a>
+  <a href="https://dilshad.digital"><img src="https://img.shields.io/badge/Website-dilshad.digital-1a1a2e?style=flat&labelColor=0a0a10" alt="Website: dilshad.digital"></a>
+  <a href="https://dilshad.digital/portfolio"><img src="https://img.shields.io/badge/Portfolio-Client_work_%26_apps-1a1a2e?style=flat&labelColor=0a0a10" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/dilshad-ahmed95/"><img src="https://img.shields.io/badge/LinkedIn-Dilshad_Ahmed-1a1a2e?style=flat&logo=linkedin&logoColor=white&labelColor=0a0a10" alt="LinkedIn"></a>
+  <a href="https://apps.apple.com/us/developer/dilshad-ahmed/id6822071956"><img src="https://img.shields.io/badge/App_Store-7_apps-1a1a2e?style=flat&logo=apple&logoColor=white&labelColor=0a0a10" alt="App Store: 7 apps"></a>
+  <a href="mailto:Dilshadkurd95@gmail.com"><img src="https://img.shields.io/badge/Email-Dilshadkurd95%40gmail.com-1a1a2e?style=flat&labelColor=0a0a10" alt="Email"></a>
 </p>
 
 ### About
