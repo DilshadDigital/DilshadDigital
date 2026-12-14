@@ -10,14 +10,14 @@
 
 ### Software developer in Duhok, Kurdistan Region of Iraq
 
-I'm **Dilshad Ahmed**, founder of [Dilshad.Digital](https://dilshad.digital/dilshad-ahmed). I build and maintain business software, websites and mobile apps. I work in Kurdish, Arabic and English.
+I'm **Dilshad Ahmed**, founder of [Dilshad.Digital](https://dilshad.digital/dilshad-ahmed). I build and maintain business software, websites and mobile apps. I work remotely from Duhok with teams across Iraq and abroad, in Kurdish, Arabic and English.
 
 - [TGF distribution system](https://dilshad.digital/work/tgf): an ERP, and TGF Mobile for agents and customers.
 - [Vajeen Specialist Laboratory](https://dilshad.digital/work/vajeen-lab-lims): a Duhok laboratory system for registration, orders, results and reports.
 - [Apollo Business Suite](https://dilshad.digital/work/apollo-business-suite): POS, inventory, purchasing, accounting, HR and distribution.
 - [Basemate](https://dilshad.digital/basemate): a native Mac app for MDB and ACCDB databases, including queries, forms and reports.
 
-[View my portfolio](https://dilshad.digital/portfolio) · [Discuss your project](https://dilshad.digital/dilshad-ahmed) · [LinkedIn](https://www.linkedin.com/in/dilshad-ahmed95/)
+[Visit four client websites](https://dilshad.digital/portfolio#client-sites) · [Discuss your project](https://dilshad.digital/dilshad-ahmed#inquiry) · [LinkedIn](https://www.linkedin.com/in/dilshad-ahmed95/)
 
 [Apple developer page](https://apps.apple.com/iq/developer/dilshad-ahmed/id6822071956) · [Google Play publisher](https://play.google.com/store/apps/developer?id=DILSHAD.DIGITAL) · Masterly Quiz for [Android](https://play.google.com/store/apps/details?id=com.masterlyquiz.app) and [iPhone](https://apps.apple.com/iq/app/masterly-quiz/id6834789677)
 
@@ -61,6 +61,9 @@ Profile in [العربية](https://dilshad.digital/ar/dilshad-ahmed) and [کو�
 <br>
 
 ### Open source
+
+- **[Offline sales demo](https://github.com/DilshadDigital/offline-sales-demo)** shows how a till can save a sale without a connection and retry without duplicating it. The example uses fictional products.
+- **[Kurdish and Arabic receipt examples](https://github.com/DilshadDigital/kurdish-receipt-examples)** compare broken and corrected layouts for product codes and phone numbers in right-to-left text.
 
 - **[al-quran](https://github.com/DilshadDigital/al-quran)**: a private, ad-free Muslim companion in Flutter for iPhone, iPad, Mac, Android and the web. Page-accurate Madani mushaf, prayer times tested against AlAdhan, Qibla, adhkar, 27 languages including Kurdish and Arabic. [Try the web version](https://dilshad55.github.io/alquran-app/app/).
 
