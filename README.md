@@ -29,7 +29,7 @@ Profile in [العربية](https://dilshad.digital/ar/dilshad-ahmed) and [کو�
 
 <table>
   <tr>
-    <td width="33%" valign="top"><a href="https://dilshad.digital/work/apollo-business-suite"><img src="https://dilshad.digital/images/portfolio/apollo-site.webp" alt="Apollo Business Suite"></a><br><b><a href="https://dilshad.digital/work/apollo-business-suite">Apollo Business Suite</a></b><br><sub>ERP &amp; POS platform for businesses in Kurdistan</sub></td>
+    <td width="33%" valign="top"><a href="https://dilshad.digital/work/apollo-business-suite"><img src="https://dilshad.digital/images/demo/office-stock-history.webp" alt="Apollo Business Suite, stock history with example data"></a><br><b><a href="https://dilshad.digital/work/apollo-business-suite">Apollo Business Suite</a></b><br><sub>ERP &amp; POS platform for businesses in Kurdistan</sub></td>
     <td width="33%" valign="top"><a href="https://dilshad.digital/work/vajeen-lab-lims"><img src="https://dilshad.digital/images/portfolio/vajeenlab-site.webp" alt="Vajeen Lab LIMS"></a><br><b><a href="https://dilshad.digital/work/vajeen-lab-lims">Vajeen Lab LIMS</a></b><br><sub>Laboratory information system and website, Duhok</sub></td>
     <td width="33%" valign="top"><a href="https://dilshad.digital/work/menova"><img src="https://dilshad.digital/images/portfolio/menuova-site.webp" alt="Menova"></a><br><b><a href="https://dilshad.digital/work/menova">Menova</a></b><br><sub>QR digital menus for restaurants and cafés</sub></td>
   </tr>
