@@ -12,7 +12,7 @@
 
 I'm **Dilshad Ahmed**, founder of [Dilshad.Digital](https://dilshad.digital/dilshad-ahmed). I build and maintain business software, websites and mobile apps. I work in Kurdish, Arabic and English.
 
-- [TGF distribution system](https://dilshad.digital/work/tgf): an ERP connected to a field-sales app and an Android customer app.
+- [TGF distribution system](https://dilshad.digital/work/tgf): an ERP, and TGF Mobile for agents and customers.
 - [Vajeen Specialist Laboratory](https://dilshad.digital/work/vajeen-lab-lims): a Duhok laboratory system for registration, orders, results and reports.
 - [Apollo Business Suite](https://dilshad.digital/work/apollo-business-suite): POS, inventory, purchasing, accounting, HR and distribution.
 - [Basemate](https://dilshad.digital/basemate): a native Mac app for MDB and ACCDB databases, including queries, forms and reports.
