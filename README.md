@@ -15,10 +15,10 @@ I'm **Dilshad Ahmed**, founder of [Dilshad.Digital](https://dilshad.digital/dils
 - [TGF distribution system](https://dilshad.digital/work/tgf): an ordering website, distribution, accounting and HR, plus TGF Mobile for agents and customers.
 - [Vajeen Specialist Laboratory](https://dilshad.digital/work/vajeen-lab-lims): a Duhok lab website and system for home collection requests, digital results and referring doctors.
 - [Apollo Business Suite](https://dilshad.digital/work/apollo-business-suite): POS, inventory, purchasing, accounting, HR and distribution.
-- [Retail project notes](https://dilshad.digital/portfolio#client-notes) cover serial numbers and thermal labels for OmerTech, custom paint codes for Build Better and offline checkout for local shops.
+- [Retail project notes](https://dilshad.digital/portfolio#client-notes) cover [serial numbers and thermal labels](https://dilshad.digital/blog/phone-shop-pos-serial-numbers-duhok#serial-demo) for OmerTech, [paint and ink codes](https://dilshad.digital/blog/paint-shop-pos-colour-codes) for Build Better and offline checkout for local shops.
 - [Basemate](https://dilshad.digital/basemate): a native Mac app for MDB and ACCDB databases, including queries, forms and reports.
 
-[Visit six client websites](https://dilshad.digital/portfolio#client-sites) · [Discuss your project](https://dilshad.digital/dilshad-ahmed#inquiry) · [LinkedIn](https://www.linkedin.com/in/dilshad-ahmed95/)
+[Visit six client websites](https://dilshad.digital/portfolio#client-sites) · [Copy a project brief](https://dilshad.digital/blog/software-project-brief-iraq) · [Discuss your project](https://dilshad.digital/dilshad-ahmed#inquiry) · [LinkedIn](https://www.linkedin.com/in/dilshad-ahmed95/)
 
 [Apple developer page](https://apps.apple.com/iq/developer/dilshad-ahmed/id6822071956) · [Google Play publisher](https://play.google.com/store/apps/developer?id=DILSHAD.DIGITAL) · Masterly Quiz for [Android](https://play.google.com/store/apps/details?id=com.masterlyquiz.app) and [iPhone](https://apps.apple.com/iq/app/masterly-quiz/id6834789677)
 
