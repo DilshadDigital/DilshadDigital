@@ -8,13 +8,20 @@
   <a href="mailto:Dilshadkurd95@gmail.com"><img src="https://img.shields.io/badge/Email-Dilshadkurd95%40gmail.com-1a1a2e?style=flat&labelColor=0a0a10" alt="Email"></a>
 </p>
 
-### About
+### Software developer in Duhok, Kurdistan Region of Iraq
 
-I'm **Dilshad Ahmed**, a full-stack and mobile app developer based in **Duhok, Kurdistan Region of Iraq**, and the founder of **[Dilshad.Digital](https://dilshad.digital)** (2017). I design, build and maintain business software and apps for companies in Kurdistan, across Iraq and abroad, and I stay with a system after launch: hosting, updates, support and new features.
+I'm **Dilshad Ahmed**, founder of [Dilshad.Digital](https://dilshad.digital/dilshad-ahmed). I build and maintain business software, websites and mobile apps. I work in Kurdish, Arabic and English.
 
-- **Business systems** in daily use at TGF, Vajeen Specialist Laboratory, Darash, Roshna Medical, Saido Oil, Kocher Cigar, Omer Store and Rasan Precast
-- **Seven apps** on the App Store under my own name, and Masterly Quiz on Google Play
-- **Working languages:** Kurdish, Arabic and English · profile in [العربية](https://dilshad.digital/ar/dilshad-ahmed) and [کوردی](https://dilshad.digital/ku/dilshad-ahmed)
+- [TGF distribution system](https://dilshad.digital/work/tgf): an ERP connected to a field-sales app and an Android customer app.
+- [Vajeen Specialist Laboratory](https://dilshad.digital/work/vajeen-lab-lims): a Duhok laboratory system for registration, orders, results and reports.
+- [Apollo Business Suite](https://dilshad.digital/work/apollo-business-suite): POS, inventory, purchasing, accounting, HR and distribution.
+- [Basemate](https://dilshad.digital/basemate): a native Mac app for MDB and ACCDB databases, including queries, forms and reports.
+
+[View my portfolio](https://dilshad.digital/portfolio) · [Discuss your project](https://dilshad.digital/dilshad-ahmed) · [LinkedIn](https://www.linkedin.com/in/dilshad-ahmed95/)
+
+[Apple developer page](https://apps.apple.com/iq/developer/dilshad-ahmed/id6822071956) · [Google Play publisher](https://play.google.com/store/apps/developer?id=DILSHAD.DIGITAL) · Masterly Quiz for [Android](https://play.google.com/store/apps/details?id=com.masterlyquiz.app) and [iPhone](https://apps.apple.com/iq/app/masterly-quiz/id6834789677)
+
+Profile in [العربية](https://dilshad.digital/ar/dilshad-ahmed) and [کوردی](https://dilshad.digital/ku/dilshad-ahmed)
 
 <br>
 
@@ -22,7 +29,7 @@ I'm **Dilshad Ahmed**, a full-stack and mobile app developer based in **Duhok, K
 
 <table>
   <tr>
-    <td width="33%" valign="top"><a href="https://dilshad.digital/work/apollo-business-suite"><img src="https://dilshad.digital/images/portfolio/apollo-site.webp" alt="Apollo Business Suite"></a><br><b><a href="https://dilshad.digital/work/apollo-business-suite">Apollo Business Suite</a></b><br><sub>ERP &amp; POS platform used by companies across Kurdistan</sub></td>
+    <td width="33%" valign="top"><a href="https://dilshad.digital/work/apollo-business-suite"><img src="https://dilshad.digital/images/portfolio/apollo-site.webp" alt="Apollo Business Suite"></a><br><b><a href="https://dilshad.digital/work/apollo-business-suite">Apollo Business Suite</a></b><br><sub>ERP &amp; POS platform for businesses in Kurdistan</sub></td>
     <td width="33%" valign="top"><a href="https://dilshad.digital/work/vajeen-lab-lims"><img src="https://dilshad.digital/images/portfolio/vajeenlab-site.webp" alt="Vajeen Lab LIMS"></a><br><b><a href="https://dilshad.digital/work/vajeen-lab-lims">Vajeen Lab LIMS</a></b><br><sub>Laboratory information system and website, Duhok</sub></td>
     <td width="33%" valign="top"><a href="https://dilshad.digital/work/menova"><img src="https://dilshad.digital/images/portfolio/menuova-site.webp" alt="Menova"></a><br><b><a href="https://dilshad.digital/work/menova">Menova</a></b><br><sub>QR digital menus for restaurants and cafés</sub></td>
   </tr>
@@ -33,7 +40,7 @@ I'm **Dilshad Ahmed**, a full-stack and mobile app developer based in **Duhok, K
   </tr>
 </table>
 
-<p align="center"><sub>Also: <a href="https://dilshad.digital/work/tgf">TGF ERP &amp; mobile apps</a> · <a href="https://dilshad.digital/work/apollo-pos">Apollo POS (Rust, offline desktop)</a> · <a href="https://dilshad.digital/work/government-purchase-system">a government purchase &amp; archive system</a> · <a href="https://dilshad.digital/portfolio"><b>full portfolio →</b></a></sub></p>
+<p align="center"><sub>Also: <a href="https://dilshad.digital/work/tgf">TGF ERP &amp; mobile apps</a> · <a href="https://dilshad.digital/work/apollo-pos">Apollo POS (Rust desktop till, in development)</a> · <a href="https://dilshad.digital/work/government-purchase-system">a government purchase &amp; archive system</a> · <a href="https://dilshad.digital/portfolio"><b>full portfolio →</b></a></sub></p>
 
 <br>
 
@@ -47,7 +54,7 @@ I'm **Dilshad Ahmed**, a full-stack and mobile app developer based in **Duhok, K
     <td align="center" width="14%"><a href="https://dilshad.digital/inkvale/"><img src="https://dilshad.digital/images/portfolio/inkvale-icon.webp" width="72" alt="Inkvale"></a><br><b>Inkvale</b><br><sub>PDF editor &amp; signing</sub><br><a href="https://apps.apple.com/us/app/inkvale-pdf-editor-sign/id6843766567"><sub>App Store</sub></a></td>
     <td align="center" width="14%"><a href="https://dilshad.digital/scriptboard/"><img src="https://dilshad.digital/images/portfolio/scriptboard-icon.webp" width="72" alt="Scriptboard"></a><br><b>Scriptboard</b><br><sub>Screenplay &amp; storyboard</sub><br><a href="https://apps.apple.com/us/app/scriptboard-storyboard-maker/id6841190796"><sub>App Store</sub></a></td>
     <td align="center" width="14%"><a href="https://dilshad.digital/ebooklibrary"><img src="https://dilshad.digital/images/portfolio/epub-reader-icon.webp" width="72" alt="EPUB Reader"></a><br><b>EPUB Reader</b><br><sub>eBook library</sub><br><a href="https://apps.apple.com/us/app/epub-reader-my-ebook-library/id6843769017"><sub>App Store</sub></a></td>
-    <td align="center" width="14%"><a href="https://dilshad.digital/apps/masterly-quiz"><img src="https://dilshad.digital/images/portfolio/masterly-quiz-icon.webp" width="72" alt="Masterly Quiz"></a><br><b>Masterly Quiz</b><br><sub>Grade 12 exam practice</sub><br><a href="https://apps.apple.com/us/app/masterly-quiz/id6834789677"><sub>App Store</sub></a></td>
+    <td align="center" width="14%"><a href="https://dilshad.digital/apps/masterly-quiz"><img src="https://dilshad.digital/images/portfolio/masterly-quiz-icon.webp" width="72" alt="Masterly Quiz"></a><br><b>Masterly Quiz</b><br><sub>Grade 12 exam practice</sub><br><a href="https://apps.apple.com/us/app/masterly-quiz/id6834789677"><sub>App Store</sub></a> · <a href="https://play.google.com/store/apps/details?id=com.masterlyquiz.app"><sub>Google Play</sub></a></td>
   </tr>
 </table>
 
@@ -55,7 +62,7 @@ I'm **Dilshad Ahmed**, a full-stack and mobile app developer based in **Duhok, K
 
 ### Open source
 
-- **[al-quran](https://github.com/DilshadDigital/al-quran)**: a private, ad-free Muslim companion in Flutter for iPhone, iPad, Mac, Android and the web. Page-accurate Madani mushaf, prayer times tested against AlAdhan, Qibla, adhkar, 29 languages including Kurdish and Arabic. [Try the web version](https://dilshad55.github.io/alquran-app/app/).
+- **[al-quran](https://github.com/DilshadDigital/al-quran)**: a private, ad-free Muslim companion in Flutter for iPhone, iPad, Mac, Android and the web. Page-accurate Madani mushaf, prayer times tested against AlAdhan, Qibla, adhkar, 27 languages including Kurdish and Arabic. [Try the web version](https://dilshad55.github.io/alquran-app/app/).
 
 <br>
 
