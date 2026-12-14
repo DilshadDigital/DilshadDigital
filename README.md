@@ -8,9 +8,11 @@
   <a href="mailto:info@dilshad.digital"><img src="https://img.shields.io/badge/Email-info%40dilshad.digital-1a1a2e?style=flat&labelColor=0a0a10" alt="Email"></a>
 </p>
 
-### Software developer in Duhok, Kurdistan Region of Iraq
+### Dilshad Ahmed · Software developer in Duhok, Iraq
 
-I'm **Dilshad Ahmed**, founder of [Dilshad.Digital](https://dilshad.digital/dilshad-ahmed). I build and maintain business software, websites and mobile apps. I work remotely from Duhok with teams across Iraq and abroad, in Kurdish, Arabic and English.
+I'm **Dilshad Ahmed**, founder of [Dilshad.Digital](https://dilshad.digital/dilshad-ahmed). I work directly with clients online from Duhok in the Kurdistan Region of Iraq. I build business systems, websites and mobile apps, and work in Kurdish, Arabic and English.
+
+[Developer CV](https://dilshad.digital/dilshad-ahmed/cv) · [See my work](https://dilshad.digital/dilshad-ahmed#selected-work) · [What to expect when hiring me](https://dilshad.digital/services#first-delivery)
 
 - [TGF distribution system](https://dilshad.digital/work/tgf): an ordering website, distribution, accounting and HR, plus TGF Mobile for agents and customers.
 - [Vajeen Specialist Laboratory](https://dilshad.digital/work/vajeen-lab-lims): a Duhok lab website and system for home collection requests, digital results and referring doctors.
@@ -60,6 +62,14 @@ Profile in [العربية](https://dilshad.digital/ar/dilshad-ahmed) and [کو�
 </table>
 
 <br>
+
+### Try the examples
+
+- [Reconcile a one-carton return](https://dilshad.digital/blog/distribution-sales-return-reconciliation) across a warehouse and a customer account. The article includes test screenshots and a five-row CSV.
+- [Test a checkout offline](https://dilshad.digital/blog/offline-checkout-shop-test) with a sale, a restart and a return.
+- [Check a Basemate export](https://dilshad.digital/blog/basemate-export-checks) for leading zeros, embedded commas and empty fields.
+
+More examples in [English](https://dilshad.digital/blog#samples) · [العربية](https://dilshad.digital/ar/blog#samples) · [سۆرانی](https://dilshad.digital/ku/blog#samples)
 
 ### Open source
 
