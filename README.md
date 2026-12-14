@@ -5,19 +5,20 @@
   <a href="https://dilshad.digital/portfolio"><img src="https://img.shields.io/badge/Portfolio-Client_work_%26_apps-1a1a2e?style=flat&labelColor=0a0a10" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/dilshad-ahmed95/"><img src="https://img.shields.io/badge/LinkedIn-Dilshad_Ahmed-1a1a2e?style=flat&logo=linkedin&logoColor=white&labelColor=0a0a10" alt="LinkedIn"></a>
   <a href="https://apps.apple.com/us/developer/dilshad-ahmed/id6822071956"><img src="https://img.shields.io/badge/App_Store-7_apps-1a1a2e?style=flat&logo=apple&logoColor=white&labelColor=0a0a10" alt="App Store: 7 apps"></a>
-  <a href="mailto:Dilshadkurd95@gmail.com"><img src="https://img.shields.io/badge/Email-Dilshadkurd95%40gmail.com-1a1a2e?style=flat&labelColor=0a0a10" alt="Email"></a>
+  <a href="mailto:info@dilshad.digital"><img src="https://img.shields.io/badge/Email-info%40dilshad.digital-1a1a2e?style=flat&labelColor=0a0a10" alt="Email"></a>
 </p>
 
 ### Software developer in Duhok, Kurdistan Region of Iraq
 
 I'm **Dilshad Ahmed**, founder of [Dilshad.Digital](https://dilshad.digital/dilshad-ahmed). I build and maintain business software, websites and mobile apps. I work remotely from Duhok with teams across Iraq and abroad, in Kurdish, Arabic and English.
 
-- [TGF distribution system](https://dilshad.digital/work/tgf): an ERP, and TGF Mobile for agents and customers.
-- [Vajeen Specialist Laboratory](https://dilshad.digital/work/vajeen-lab-lims): a Duhok laboratory system for registration, orders, results and reports.
+- [TGF distribution system](https://dilshad.digital/work/tgf): an ordering website, distribution, accounting and HR, plus TGF Mobile for agents and customers.
+- [Vajeen Specialist Laboratory](https://dilshad.digital/work/vajeen-lab-lims): a Duhok lab website and system for home collection requests, digital results and referring doctors.
 - [Apollo Business Suite](https://dilshad.digital/work/apollo-business-suite): POS, inventory, purchasing, accounting, HR and distribution.
+- [Retail project notes](https://dilshad.digital/portfolio#client-notes) cover serial numbers and thermal labels for OmerTech, custom paint codes for Build Better and offline checkout for local shops.
 - [Basemate](https://dilshad.digital/basemate): a native Mac app for MDB and ACCDB databases, including queries, forms and reports.
 
-[Visit four client websites](https://dilshad.digital/portfolio#client-sites) · [Discuss your project](https://dilshad.digital/dilshad-ahmed#inquiry) · [LinkedIn](https://www.linkedin.com/in/dilshad-ahmed95/)
+[Visit six client websites](https://dilshad.digital/portfolio#client-sites) · [Discuss your project](https://dilshad.digital/dilshad-ahmed#inquiry) · [LinkedIn](https://www.linkedin.com/in/dilshad-ahmed95/)
 
 [Apple developer page](https://apps.apple.com/iq/developer/dilshad-ahmed/id6822071956) · [Google Play publisher](https://play.google.com/store/apps/developer?id=DILSHAD.DIGITAL) · Masterly Quiz for [Android](https://play.google.com/store/apps/details?id=com.masterlyquiz.app) and [iPhone](https://apps.apple.com/iq/app/masterly-quiz/id6834789677)
 
@@ -40,7 +41,7 @@ Profile in [العربية](https://dilshad.digital/ar/dilshad-ahmed) and [کو�
   </tr>
 </table>
 
-<p align="center"><sub>Also: <a href="https://dilshad.digital/work/tgf">TGF ERP &amp; mobile apps</a> · <a href="https://dilshad.digital/work/apollo-pos">Apollo POS (Rust desktop till, in development)</a> · <a href="https://dilshad.digital/work/government-purchase-system">a government purchase &amp; archive system</a> · <a href="https://dilshad.digital/portfolio"><b>full portfolio →</b></a></sub></p>
+<p align="center"><sub>Also: <a href="https://dilshad.digital/work/tgf">TGF ERP &amp; mobile apps</a> · <a href="https://dilshad.digital/work/apollo-pos">Apollo POS (offline desktop till in Rust)</a> · <a href="https://dilshad.digital/work/government-purchase-system">public-sector management software and a supervisor app</a> · <a href="https://dilshad.digital/portfolio"><b>full portfolio →</b></a></sub></p>
 
 <br>
 
@@ -77,6 +78,6 @@ Profile in [العربية](https://dilshad.digital/ar/dilshad-ahmed) and [کو�
 
 <br>
 
-<a href="mailto:Dilshadkurd95@gmail.com?subject=Project%20inquiry"><img src="assets/footer.webp" alt="Let's build something: dilshad.digital" width="100%"></a>
+<a href="mailto:info@dilshad.digital?subject=Project%20inquiry"><img src="assets/footer.webp" alt="Let's build something: dilshad.digital" width="100%"></a>
 
 <p align="center"><sub>Dilshad Ahmed · <a href="https://dilshad.digital">Dilshad.Digital</a> · Duhok, Kurdistan Region, Iraq · <a href="https://dilshad.digital/services">Services</a> · <a href="https://dilshad.digital/press-kit">Press kit</a></sub></p>
